@@ -43,8 +43,12 @@ Frontend features a Home page  with banner image, navigation bar and footer.
 
 ## Images screenshots are located in frontend/public folder.
 
-<img src="1.png/>
-<img src="2.png/>
-<img src="3.png/>
-<img src="4.png/>
-<img src="5.png/>
+<img src="/frontend/public/1.png>
+
+<img src="/frontend/public/2.png>
+
+<img src="/frontend/public/3.png>
+
+<img src="/frontend/public/4.png>
+
+<img src="/frontend/public/5.png>
