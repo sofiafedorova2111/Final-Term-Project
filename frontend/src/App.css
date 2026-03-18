@@ -1,0 +1,111 @@
+body {
+  font-family: "Noto Sans Display", sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: #EAFDF8;
+}
+
+h1{
+ color:#7C616C;
+ font-size:40px;
+
+}
+ h1, h2, h3 {
+  margin-top: 20px;
+
+  
+}
+
+
+nav ul li {
+  padding: 0;
+  margin: 0;
+}
+
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #7C616C;
+  font-weight: bold;
+  display: block;
+  background-color: #DDCAD9;
+  padding: 12px 20px;
+}
+
+nav ul li a:hover {
+  text-decoration: none;
+  color:#EAFDF8;
+  background-color:dimgrey;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 20px;
+
+
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  background: #E0FBFC;
+  margin: 8px auto;
+  padding: 10px;
+  width: 60%;
+  border-radius: 5px;
+  border: 1.5px solid #7C616C;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+  width: 220px;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #C5D9E2;   
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #C9F0FF;  
+}
+
+#btnSubmit{
+  color:#7C616C;
+  background-color:#DDCAD9;
+  width:200px;
+  border-radius: 13px;
+  font-size:20px;
+  border:1px, white;
+}
+
+#btnSubmit:hover{
+  background-color:#C9F0FF;
+}
+
+#btnDelete{
+  margin:10px;
+  color:#7C616C;
+  background-color:#DDCAD9;
+  width:150px;
+  border-radius: 13px;
+  font-size:20px;
+  border:1px, white;
+}
+
+#img{
+  border-radius:5px;
+  border: 2px solid #7C616C;
+}
